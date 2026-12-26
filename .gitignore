@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Deep Learning weights (downloaded automatically by Ultralytics)
+*.pt
+*.onnx
+*.engine
+
+# Credentials & local secrets
+.env
+secrets.h
+
+# Raw video & temporary CAD/Office lockfiles
+*.mp4
+*.webm
+*.avi
+~$*
+*.tmp
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store

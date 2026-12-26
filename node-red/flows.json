@@ -1,0 +1,1460 @@
+[
+    {
+        "id": "fb8a3eb31120acc4",
+        "type": "tab",
+        "label": "MANUAL",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Raspberry Pi MQTT",
+        "broker": "YOUR_MQTT_BROKER_IP",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "grp_controle",
+        "type": "ui_group",
+        "name": "MANUAL CONTROL",
+        "tab": "dashboard-tab",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp_sensores",
+        "type": "ui_group",
+        "name": "SENSORS",
+        "tab": "dashboard-tab",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4faa35fb035a1154",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#3d3846",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#3d3846",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#3d3846",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#625a70",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#3d3846",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "236842279c556074",
+        "type": "ui_group",
+        "name": "JOYSTICK",
+        "tab": "dashboard-tab",
+        "order": 6,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ba20ab0b6424725f",
+        "type": "ui_group",
+        "name": "MODES",
+        "tab": "dashboard-tab",
+        "order": 5,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "group_pid",
+        "type": "ui_group",
+        "name": "CONTROLS",
+        "tab": "dashboard-tab",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "dashboard-tab",
+        "type": "ui_tab",
+        "name": "MY ROBOT",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "408ba89d4ced5b90",
+        "type": "ui_group",
+        "name": "FPV",
+        "tab": "dashboard-tab",
+        "order": 2,
+        "disp": true,
+        "width": "8",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "678616e62b06a288",
+        "type": "ui_spacer",
+        "z": "fb8a3eb31120acc4",
+        "name": "spacer",
+        "group": "grp_controle",
+        "order": 2,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "58960dea49a27d3f",
+        "type": "ui_spacer",
+        "z": "fb8a3eb31120acc4",
+        "name": "spacer",
+        "group": "grp_controle",
+        "order": 4,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "d0fcd4d0839e0766",
+        "type": "ui_spacer",
+        "z": "fb8a3eb31120acc4",
+        "name": "spacer",
+        "group": "grp_controle",
+        "order": 7,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "b0361f745d1053df",
+        "type": "ui_spacer",
+        "z": "fb8a3eb31120acc4",
+        "name": "spacer",
+        "group": "grp_controle",
+        "order": 8,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "495073329e08b4b0",
+        "type": "remote-config",
+        "name": "My RoBoT",
+        "host": "YOUR_CAMERA_HOST",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "lrbc8y0ya6mihnty1jza4h1o4qkee8ccm5ym4jjldf0xejt1ikhbri1fh6hvnliv",
+        "server": "nodered03.remote-red.com",
+        "region": "us"
+    },
+    {
+        "id": "b1bd7d208290d984",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "CMD MOVE",
+        "topic": "agv/control/move",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 530,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "547d7bbaedd4efcc",
+        "type": "ui_button",
+        "z": "fb8a3eb31120acc4",
+        "name": "FORWARD",
+        "group": "grp_controle",
+        "order": 1,
+        "width": 6,
+        "height": 2,
+        "passthru": false,
+        "label": "FORWARD",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#2c3e50",
+        "className": "",
+        "icon": "fa-arrow-up",
+        "payload": "forward",
+        "payloadType": "str",
+        "topic": "agv/control/move",
+        "topicType": "msg",
+        "x": 150,
+        "y": 120,
+        "wires": [
+            [
+                "9ad5043c5b8f3f26"
+            ]
+        ]
+    },
+    {
+        "id": "e692042b53527198",
+        "type": "ui_button",
+        "z": "fb8a3eb31120acc4",
+        "name": "RIGHT",
+        "group": "grp_controle",
+        "order": 6,
+        "width": 2,
+        "height": 2,
+        "passthru": false,
+        "label": "LEFT",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#2c3e50",
+        "className": "",
+        "icon": "fa-arrow-left",
+        "payload": "left",
+        "payloadType": "str",
+        "topic": "agv/control/move",
+        "topicType": "msg",
+        "x": 140,
+        "y": 200,
+        "wires": [
+            [
+                "39dfe1c56c791527"
+            ]
+        ]
+    },
+    {
+        "id": "3cea2e347e550424",
+        "type": "ui_button",
+        "z": "fb8a3eb31120acc4",
+        "name": "STOP",
+        "group": "grp_controle",
+        "order": 3,
+        "width": 2,
+        "height": 4,
+        "passthru": false,
+        "label": "STOP",
+        "tooltip": "",
+        "color": "white",
+        "bgcolor": "#c0392b",
+        "className": "",
+        "icon": "fa-stop",
+        "payload": "stop",
+        "payloadType": "str",
+        "topic": "agv/control/move",
+        "topicType": "msg",
+        "x": 130,
+        "y": 280,
+        "wires": [
+            [
+                "0d34b1cbbc56a440"
+            ]
+        ]
+    },
+    {
+        "id": "b7e59f64e56e57fd",
+        "type": "ui_button",
+        "z": "fb8a3eb31120acc4",
+        "name": "LEFT",
+        "group": "grp_controle",
+        "order": 5,
+        "width": 2,
+        "height": 2,
+        "passthru": false,
+        "label": "RIGHT",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#2c3e50",
+        "className": "",
+        "icon": "fa-arrow-right",
+        "payload": "right",
+        "payloadType": "str",
+        "topic": "agv/control/move",
+        "topicType": "msg",
+        "x": 130,
+        "y": 360,
+        "wires": [
+            [
+                "ab75923f5d56b756"
+            ]
+        ]
+    },
+    {
+        "id": "89ee2b8f2ebd4265",
+        "type": "ui_button",
+        "z": "fb8a3eb31120acc4",
+        "name": "BACKWARD",
+        "group": "grp_controle",
+        "order": 9,
+        "width": 6,
+        "height": 2,
+        "passthru": false,
+        "label": "BACKWARD",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "#2c3e50",
+        "className": "",
+        "icon": "fa-arrow-down",
+        "payload": "backward",
+        "payloadType": "str",
+        "topic": "agv/control/move",
+        "topicType": "msg",
+        "x": 150,
+        "y": 440,
+        "wires": [
+            [
+                "b0c33a6a131137b3"
+            ]
+        ]
+    },
+    {
+        "id": "9ad5043c5b8f3f26",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function F",
+        "func": "if (flow.get(\"screen_on\") === true) {\n    node.status({fill:\"blue\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 120,
+        "wires": [
+            [
+                "b1bd7d208290d984"
+            ]
+        ]
+    },
+    {
+        "id": "39dfe1c56c791527",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function R",
+        "func": "if (flow.get(\"screen_on\") === true) {\n    node.status({fill:\"blue\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 200,
+        "wires": [
+            [
+                "b1bd7d208290d984"
+            ]
+        ]
+    },
+    {
+        "id": "0d34b1cbbc56a440",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function S",
+        "func": "if (flow.get(\"screen_on\") === true) {\n    node.status({fill:\"blue\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 280,
+        "wires": [
+            [
+                "b1bd7d208290d984"
+            ]
+        ]
+    },
+    {
+        "id": "ab75923f5d56b756",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function L",
+        "func": "if (flow.get(\"screen_on\") === true) {\n    node.status({fill:\"blue\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "b1bd7d208290d984"
+            ]
+        ]
+    },
+    {
+        "id": "b0c33a6a131137b3",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function B",
+        "func": "if (flow.get(\"screen_on\") === true) {\n    node.status({fill:\"blue\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 440,
+        "wires": [
+            [
+                "b1bd7d208290d984"
+            ]
+        ]
+    },
+    {
+        "id": "2ae2fd42ef69c039",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "",
+        "label": "LED - +",
+        "tooltip": "",
+        "group": "group_pid",
+        "order": 1,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/control/led",
+        "topicType": "str",
+        "min": 0,
+        "max": "1000",
+        "step": "10",
+        "className": "",
+        "x": 140,
+        "y": 740,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "62076b8b3fbec1b7",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "",
+        "label": "LED ON",
+        "tooltip": "",
+        "group": "group_pid",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "agv/control/led",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "500",
+        "onvalueType": "num",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "0",
+        "offvalueType": "num",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 140,
+        "y": 800,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "slider_kp",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "Kp",
+        "label": "Kp",
+        "tooltip": "Ajusta a força com que o robô tenta voltar pra linha",
+        "group": "group_pid",
+        "order": 2,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/pid/kp",
+        "topicType": "str",
+        "min": 0,
+        "max": 10,
+        "step": "0.1",
+        "className": "",
+        "x": 130,
+        "y": 560,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "slider_kd",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "Kd",
+        "label": "Kd",
+        "tooltip": "Evita que o robô fique sambando (oscilando)",
+        "group": "group_pid",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/pid/kd",
+        "topicType": "str",
+        "min": 0,
+        "max": 10,
+        "step": "0.1",
+        "className": "",
+        "x": 130,
+        "y": 620,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "slider_ki",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "Ki",
+        "label": "Ki",
+        "tooltip": "Geralmente zero em seguidores de linha simples",
+        "group": "group_pid",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/pid/ki",
+        "topicType": "str",
+        "min": 0,
+        "max": 2,
+        "step": "0.01",
+        "className": "",
+        "x": 130,
+        "y": 680,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_pid",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "CMD SEND",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 410,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "4a4268f2c66a1291",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "",
+        "label": "Speed",
+        "tooltip": "",
+        "group": "group_pid",
+        "order": 5,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/control/speed",
+        "topicType": "str",
+        "min": 0,
+        "max": "1000",
+        "step": "10",
+        "className": "",
+        "x": 130,
+        "y": 500,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "mission_text",
+        "type": "ui_text_input",
+        "z": "fb8a3eb31120acc4",
+        "name": "Rota Customizada",
+        "label": "Digitar Rota (Enter p/ enviar)",
+        "tooltip": "Use F, R, L, S",
+        "group": "group_pid",
+        "order": 8,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "agv/control/mission",
+        "className": "",
+        "topicType": "str",
+        "x": 750,
+        "y": 80,
+        "wires": [
+            [
+                "mqtt_out_mission"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_mission",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "Enviar Missão MQTT",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 1000,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "joy_template",
+        "type": "ui_template",
+        "z": "fb8a3eb31120acc4",
+        "group": "236842279c556074",
+        "name": "🎮 Driver Xbox",
+        "order": 1,
+        "width": 6,
+        "height": 4,
+        "format": "<style>\n    \n    .xbox-panel {\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        justify-content: center;\n        height: 100%;\n        background: transparent;\n        font-family: 'Courier New', monospace;\n        user-select: none;\n    }\n\n    .header-area {\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        margin-bottom: 8px;\n        width: 100%;\n    }\n\n    .icon-status {\n        font-size: 24px;\n        color: #444;\n        transition: all 0.3s;\n        margin-bottom: 5px;\n    }\n\n    .icon-status.on {\n        color: #00ff00;\n        text-shadow: 0 0 15px #00ff00;\n        transform: scale(1.1);\n    }\n\n    .values-big {\n        font-size: 18px;\n        font-weight: bold;\n        color: #fff;\n        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);\n    }\n\n    .btn-container {\n        display: grid;\n        grid-template-columns: repeat(4, auto);\n        gap: 8px;\n        padding: 10px;\n        background: rgba(0, 0, 0, 0.3);\n        border-radius: 10px;\n    }\n\n    .x-btn {\n        width: 35px;\n        height: 35px;\n        border-radius: 50%;\n        background: #222;\n        border: 2px solid #555;\n        color: #aaa;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        font-weight: bold;\n        font-size: 11px;\n        box-shadow: inset 0 0 5px #000;\n        transition: transform 0.1s;\n    }\n\n    .x-btn.active {\n        background: #00ff00;\n        color: #000;\n        border-color: #00ff00;\n        box-shadow: 0 0 15px #00ff00;\n        transform: scale(1.1);\n    }\n\n    .btn-X.active {\n        background: #5c5cff;\n        box-shadow: 0 0 15px #5c5cff;\n        border-color: #5c5cff;\n    }\n\n    .btn-Y.active {\n        background: #ffff5c;\n        box-shadow: 0 0 15px #ffff5c;\n        border-color: #ffff5c;\n    }\n\n    .btn-A.active {\n        background: #5cff5c;\n        box-shadow: 0 0 15px #5cff5c;\n        border-color: #5cff5c;\n    }\n\n    .btn-B.active {\n        background: #ff5c5c;\n        box-shadow: 0 0 15px #ff5c5c;\n        border-color: #ff5c5c;\n    }\n\n    .btn-system {\n        border-radius: 10px;\n        width: 45px;\n        font-size: 8px;\n        letter-spacing: -1px;\n        background: #333;\n    }\n</style>\n\n<div class=\"xbox-panel\">\n    <div class=\"header-area\">\n        <i id=\"xbox-icon\" class=\"fa fa-gamepad icon-status\"></i>\n        <div id=\"joy-data\" class=\"values-big\">X:0.0 Y:0.0</div>\n    </div>\n    <div class=\"btn-container\">\n        <div id=\"btn-3\" class=\"x-btn btn-X\">X</div>\n        <div id=\"btn-2\" class=\"x-btn btn-Y\">Y</div>\n        <div id=\"btn-0\" class=\"x-btn btn-A\">A</div>\n        <div id=\"btn-1\" class=\"x-btn btn-B\">B</div>\n        <div id=\"btn-4\" class=\"x-btn\">LB</div>\n        <div id=\"btn-5\" class=\"x-btn\">RB</div>\n        <div id=\"btn-8\" class=\"x-btn btn-system\">SEL</div>\n        <div id=\"btn-9\" class=\"x-btn btn-system\">STA</div>\n    </div>\n</div>\n\n<script>\n    (function(scope) {\n    if (scope.xboxTimer) clearInterval(scope.xboxTimer);\n    scope.xboxTimer = setInterval(pollGamepads, 100); \n\n    function pollGamepads() {\n        var gp = null;\n        if (navigator.getGamepads) {\n            var list = navigator.getGamepads();\n            for(var i=0; i<list.length; i++) { if(list[i]) { gp = list[i]; break; } }\n        }\n\n        if (gp) {\n            var rawX = gp.axes[0]; \n            var rawY = -gp.axes[1]; \n            if (Math.abs(rawX) < 0.15) rawX = 0;\n            if (Math.abs(rawY) < 0.15) rawY = 0;\n\n            var btnStates = [];\n            for(var i=0; i<gp.buttons.length; i++) {\n                btnStates.push({ pressed: gp.buttons[i].pressed });\n            }\n\n            scope.send({payload: {x: rawX, y: rawY, buttons: btnStates}});\n\n            document.getElementById(\"joy-data\").innerText = \"X:\" + rawX.toFixed(1) + \"  Y:\" + rawY.toFixed(1);\n            document.getElementById(\"xbox-icon\").classList.add(\"on\");\n\n            var myButtons = [0, 1, 2, 3, 4, 5, 8, 9];\n            myButtons.forEach(function(b) {\n                var el = document.getElementById(\"btn-\" + b);\n                if (el) {\n                    if (gp.buttons[b] && gp.buttons[b].pressed) el.classList.add(\"active\");\n                    else el.classList.remove(\"active\");\n                }\n            });\n        } else {\n            document.getElementById(\"xbox-icon\").classList.remove(\"on\");\n            document.getElementById(\"joy-data\").innerText = \"DISCONECTED\";\n        }\n    }\n})(scope);\n</script>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 660,
+        "y": 520,
+        "wires": [
+            [
+                "68a871a890edd5a7",
+                "joy_mixer"
+            ]
+        ]
+    },
+    {
+        "id": "joy_mixer",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "🎛️ Mixer Arcade",
+        "func": "// --- CONFIGURAÇÕES DE PILOTAGEM ---\nvar maxPWM = 1023;   // Força máxima\nvar deadzone = 0.15; // Zona morta para evitar drift\nvar turnGain = 0.6;  // Ajuste de Giro: Menor = Curva mais suave (0.6 é um bom equilíbrio)\n\n// 1. Captura e Tratamento de Entrada\n// O Node-RED recebe x/y do joystick (-1.0 a 1.0)\nvar turn = msg.payload.x || 0; \nvar speed = msg.payload.y || 0;\n\n// 2. Deadzone (Corta ruído quando o stick está solto)\nif (Math.abs(turn) < deadzone) turn = 0;\nif (Math.abs(speed) < deadzone) speed = 0;\n\n// 3. A \"Mágica\" Exponencial (Cúbica)\n// Transforma 0.5 de entrada em 0.125 de saída (muita precisão no centro)\n// Transforma 1.0 de entrada em 1.0 de saída (força total no final)\nturn = Math.pow(turn, 3);\nspeed = Math.pow(speed, 3);\n\n// 4. Redutor de Giro (Para o robô não rodopiar demais)\nturn = turn * turnGain;\n\n// 5. Mixer Arcade (Mistura Frente com Curva)\nvar leftMotor = (speed + turn) * maxPWM;\nvar rightMotor = (speed - turn) * maxPWM;\n\n// 6. Clamping (Garante que nunca passe de 1023 ou -1023)\nleftMotor = Math.max(-maxPWM, Math.min(maxPWM, leftMotor));\nrightMotor = Math.max(-maxPWM, Math.min(maxPWM, rightMotor));\n\n// --- SAÍDA PARA O GUARDA DE TRÂNSITO ---\n// Adicionamos os tópicos para o Guarda saber quem é quem\nreturn [\n    { topic: \"cmd_left\", payload: parseInt(leftMotor) }, \n    { topic: \"cmd_right\", payload: parseInt(rightMotor) }\n];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 520,
+        "wires": [
+            [
+                "207f34374725a0d9"
+            ],
+            [
+                "e8328e5173c88210"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_wheel_left",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "Left Wheel",
+        "topic": "agv/wheels/left",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 1250,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "mqtt_wheel_right",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "Right Whell",
+        "topic": "agv/wheels/right",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 1250,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "68a871a890edd5a7",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "Joystick Router",
+        "func": "// 1. Pega a lista de botões que vem do Template\nvar b = msg.payload.buttons;\n\n// Se a lista não existir (erro de leitura), para aqui.\nif (!b) return null;\n\n// Função rápida para verificar se está apertado (Retorna true ou false)\nfunction p(id) {\n    return (b[id] && b[id].pressed) ? true : false;\n}\n\n// 2. Distribui para as 8 saídas (Baseado no seu mapeamento)\nreturn [\n    { payload: p(0) }, // Saída 1: A (Verde)\n    { payload: p(1) }, // Saída 2: B (Vermelho)\n    { payload: p(3) }, // Saída 3: X (Azul - ID 3)\n    { payload: p(2) }, // Saída 4: Y (Amarelo - ID 2)\n    { payload: p(4) }, // Saída 5: LB\n    { payload: p(5) }, // Saída 6: RB\n    { payload: p(8) }, // Saída 7: Select\n    { payload: p(9) }  // Saída 8: Start\n];",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 640,
+        "wires": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "207f34374725a0d9",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function 1",
+        "func": "if (flow.get(\"joy_on\") === true) {\n    node.status({fill:\"green\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1100,
+        "y": 480,
+        "wires": [
+            [
+                "mqtt_wheel_left"
+            ]
+        ]
+    },
+    {
+        "id": "e8328e5173c88210",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "function 2",
+        "func": "if (flow.get(\"joy_on\") === true) {\n    node.status({fill:\"green\", shape:\"dot\", text:\"ON\"});\n    return msg;\n} else {\n    node.status({fill:\"red\", shape:\"ring\", text:\"OFF\"});\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1100,
+        "y": 580,
+        "wires": [
+            [
+                "mqtt_wheel_right"
+            ]
+        ]
+    },
+    {
+        "id": "3a70b550282368f3",
+        "type": "mqtt in",
+        "z": "fb8a3eb31120acc4",
+        "name": "Ultrasonic In",
+        "topic": "agv/sensor/ultrasonic",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 1020,
+        "wires": [
+            [
+                "191172a9918c042d"
+            ]
+        ]
+    },
+    {
+        "id": "7e8e81c6a5748ea8",
+        "type": "mqtt in",
+        "z": "fb8a3eb31120acc4",
+        "name": "BATTERY IN ",
+        "topic": "agv/status/battery",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 960,
+        "wires": [
+            [
+                "dd4693d33fb59a92"
+            ]
+        ]
+    },
+    {
+        "id": "c81b99ee1d2332a5",
+        "type": "mqtt in",
+        "z": "fb8a3eb31120acc4",
+        "name": "IR Left In",
+        "topic": "agv/sensor/ir_left",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 1080,
+        "wires": [
+            [
+                "d00fed1c6b6737fe"
+            ]
+        ]
+    },
+    {
+        "id": "22fb615dc690403c",
+        "type": "mqtt in",
+        "z": "fb8a3eb31120acc4",
+        "name": "IR Right In",
+        "topic": "agv/sensor/ir_right",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 1140,
+        "wires": [
+            [
+                "5ed341e6571f0929"
+            ]
+        ]
+    },
+    {
+        "id": "d00fed1c6b6737fe",
+        "type": "ui_text",
+        "z": "fb8a3eb31120acc4",
+        "group": "grp_sensores",
+        "order": 3,
+        "width": 3,
+        "height": 2,
+        "name": "",
+        "label": "Left IR",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 410,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "5ed341e6571f0929",
+        "type": "ui_text",
+        "z": "fb8a3eb31120acc4",
+        "group": "grp_sensores",
+        "order": 4,
+        "width": 3,
+        "height": 2,
+        "name": "",
+        "label": "Right IR",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 400,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "191172a9918c042d",
+        "type": "ui_gauge",
+        "z": "fb8a3eb31120acc4",
+        "name": "",
+        "group": "grp_sensores",
+        "order": 1,
+        "width": 3,
+        "height": 4,
+        "gtype": "gage",
+        "title": "DISTANCE",
+        "label": "cm",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#e74c3c",
+            "#f1c40f",
+            "#2ecc71"
+        ],
+        "seg1": "15",
+        "seg2": "40",
+        "diff": false,
+        "className": "",
+        "x": 410,
+        "y": 1020,
+        "wires": []
+    },
+    {
+        "id": "fc6227f520ba26e3",
+        "type": "ui_gauge",
+        "z": "fb8a3eb31120acc4",
+        "name": "",
+        "group": "grp_sensores",
+        "order": 2,
+        "width": 3,
+        "height": 4,
+        "gtype": "gage",
+        "title": "BATTERY",
+        "label": "Volts %",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#e74c3c",
+            "#f1c40f",
+            "#2ecc71"
+        ],
+        "seg1": "50",
+        "seg2": "100",
+        "diff": false,
+        "className": "",
+        "x": 420,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "dd4693d33fb59a92",
+        "type": "range",
+        "z": "fb8a3eb31120acc4",
+        "minin": "7.2",
+        "maxin": "8.4",
+        "minout": "0",
+        "maxout": "100",
+        "action": "clamp",
+        "round": true,
+        "property": "payload",
+        "name": "",
+        "x": 280,
+        "y": 960,
+        "wires": [
+            [
+                "fc6227f520ba26e3"
+            ]
+        ]
+    },
+    {
+        "id": "trim_slider_agv",
+        "type": "ui_slider",
+        "z": "fb8a3eb31120acc4",
+        "name": "Motor Balance (Trim)",
+        "label": "Trim (L - R)",
+        "tooltip": "1.0 = Reto | < 1.0 = Puxa Esq | > 1.0 = Puxa Dir",
+        "group": "group_pid",
+        "order": 6,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "outs": "end",
+        "topic": "agv/pid/balance",
+        "topicType": "str",
+        "min": 0.5,
+        "max": 1.5,
+        "step": 0.05,
+        "className": "",
+        "x": 180,
+        "y": 880,
+        "wires": [
+            [
+                "mqtt_out_pid"
+            ]
+        ]
+    },
+    {
+        "id": "fpv_camera_template",
+        "type": "ui_template",
+        "z": "fb8a3eb31120acc4",
+        "group": "408ba89d4ced5b90",
+        "name": "FPV Feed",
+        "order": 1,
+        "width": 8,
+        "height": 8,
+        "format": "<div style=\"text-align:center; background:#121212; border-radius:12px; padding:10px; border: 1px solid #333;\">\n    <img src=\"http://10.207.235.68:5000/video_feed\"\n         style=\"width:100%; max-width:640px; border: 2px solid #E95420; border-radius:8px; box-shadow: 0 0 20px rgba(233, 84, 32, 0.2);\">\n\n    <div style=\"color:#E95420; font-family:'Roboto Mono',monospace; font-size:12px; margin-top:8px; font-weight:bold;\">\n        🛰️ LARA_VISION_SYSTEM_V3\n    </div>\n</div>\n\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 140,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cc8d15f34e5157a5",
+        "type": "ui_template",
+        "z": "fb8a3eb31120acc4",
+        "group": "grp_sensores",
+        "name": "CSS Global (Dark Theme)",
+        "order": 5,
+        "width": 6,
+        "height": 2,
+        "format": "<style>\n    /* --- TEMA ESCURO GLOBAL --- */\n    body.md-default-theme,\n    body,\n    md-content {\n        background-color: #121212 !important;\n        /* Fundo quase preto */\n        color: #e0e0e0 !important;\n        /* Texto claro geral */\n    }\n\n    /* Remove barra de titulo padrão */\n    md-toolbar {\n        background: #1e1e1e !important;\n        border-bottom: 1px solid #333;\n    }\n\n    /* Cards com bordas suaves */\n    .nr-dashboard-cardpanel {\n        background-color: #1e1e1e !important;\n        border: 1px solid #333;\n        border-radius: 12px !important;\n        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;\n    }\n\n    /* --- TEMA UBUNTU ORANGE (#E95420) --- */\n\n    /* NOVO: Títulos dos Grupos (SENSORS, CONTROLS, etc.) em Laranja */\n    .nr-dashboard-cardtitle {\n        color: #E95420 !important;\n        font-weight: bold;\n        /* Um pouco mais de destaque */\n    }\n\n    /* Botões Principais (Primary) e FABs */\n    md-button.md-raised.md-primary,\n    button.md-raised.md-primary,\n    md-button.md-fab {\n        background-color: #E95420 !important;\n        color: white !important;\n    }\n\n    /* Hover dos botões */\n    md-button.md-raised.md-primary:not([disabled]):hover,\n    md-button.md-fab:not([disabled]):hover {\n        background-color: #dd4814 !important;\n        /* Laranja um pouco mais escuro */\n    }\n\n    /* Switches (Interruptores) quando ligados */\n    md-switch.md-checked .md-thumb {\n        background-color: #E95420 !important;\n    }\n\n    md-switch.md-checked .md-bar {\n        background-color: rgba(233, 84, 32, 0.5) !important;\n    }\n\n    /* Sliders (Barra de velocidade e Trim) */\n    md-slider.md-min .md-thumb:after,\n    md-slider .md-thumb:after,\n    md-slider .md-track-fill {\n        background-color: #E95420 !important;\n        border-color: #E95420 !important;\n    }\n\n    /* Dropdowns e Inputs quando selecionados */\n    md-input-container.md-default-theme.md-input-focused label,\n    md-input-container.md-default-theme.md-input-focused .md-input,\n    md-select.md-default-theme.md-select-focused .md-select-value {\n        border-color: #E95420 !important;\n        color: #E95420 !important;\n    }\n\n    /* Fontes Técnicas */\n    .tech-font {\n        font-family: 'Roboto Mono', monospace;\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 350,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "11764df1b2fccac3",
+        "type": "ui_form",
+        "z": "fb8a3eb31120acc4",
+        "name": "Input Rota",
+        "label": "Rota Autônoma",
+        "group": "ba20ab0b6424725f",
+        "order": 5,
+        "width": 6,
+        "height": 1,
+        "options": [
+            {
+                "label": "Comandos (Ex: F,R,S)",
+                "value": "rota",
+                "type": "text",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "rota": ""
+        },
+        "payload": "",
+        "submit": "ENVIAR ROTA",
+        "cancel": "Limpar",
+        "topic": "agv/control/mission",
+        "topicType": "str",
+        "splitLayout": false,
+        "className": "",
+        "x": 630,
+        "y": 940,
+        "wires": [
+            [
+                "1b205989accf4e67"
+            ]
+        ]
+    },
+    {
+        "id": "1b205989accf4e67",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "Extrair String",
+        "func": "msg.payload = msg.payload.rota;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 940,
+        "wires": [
+            [
+                "77b12f1cf6f6272d"
+            ]
+        ]
+    },
+    {
+        "id": "77b12f1cf6f6272d",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "CMD MISSION",
+        "topic": "agv/control/mission",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 960,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "8af0267191a9761a",
+        "type": "remote-access",
+        "z": "fb8a3eb31120acc4",
+        "confignode": "495073329e08b4b0",
+        "name": "Remote - RED",
+        "verbose": 0,
+        "x": 740,
+        "y": 160,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "fe5a9cfdecf4ca02",
+        "type": "debug",
+        "z": "fb8a3eb31120acc4",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "a55795b595f48c59",
+        "type": "function",
+        "z": "fb8a3eb31120acc4",
+        "name": "Logic of Exclusivity (Updated v2)",
+        "func": "var mode = msg.topic;\nvar state = msg.payload;\n\nif (state === true) {\n    flow.set(\"joy_on\", (mode === \"joy\"));\n    flow.set(\"screen_on\", (mode === \"screen\"));\n    flow.set(\"line_on\", (mode === \"line\"));\n    flow.set(\"mission_on\", (mode === \"mission\"));\n    flow.set(\"ia_on\", (mode === \"ia\"));\n} else {\n    mode = \"idle\";\n    flow.set(\"joy_on\", false);\n    flow.set(\"screen_on\", false);\n    flow.set(\"line_on\", false);\n    flow.set(\"mission_on\", false);\n    flow.set(\"ia_on\", false);\n}\n\nreturn [\n    { payload: flow.get(\"joy_on\") },\n    { payload: flow.get(\"screen_on\") },\n    { payload: flow.get(\"line_on\") },\n    { payload: flow.get(\"mission_on\") },\n    { payload: flow.get(\"ia_on\") },\n    { topic: \"agv/control/mode\", payload: mode }\n];",
+        "outputs": 6,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 910,
+        "y": 1060,
+        "wires": [
+            [
+                "e5d750e73741e774"
+            ],
+            [
+                "070c963c38e20771"
+            ],
+            [
+                "995e3026174767fc"
+            ],
+            [
+                "983054a880dc8508"
+            ],
+            [
+                "b8c866c265ce6095"
+            ],
+            [
+                "210e31d69759d9f0"
+            ]
+        ]
+    },
+    {
+        "id": "b8c866c265ce6095",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "Switch IA Vision",
+        "label": "🧠 IA VISION",
+        "tooltip": "Ativa o processamento via Python no Ubuntu",
+        "group": "ba20ab0b6424725f",
+        "order": 5,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "ia",
+        "topicType": "str",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 640,
+        "y": 1180,
+        "wires": [
+            [
+                "a55795b595f48c59"
+            ]
+        ]
+    },
+    {
+        "id": "e5d750e73741e774",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "Switch Joystick",
+        "label": "🎮 JOYSTICK",
+        "group": "ba20ab0b6424725f",
+        "order": 1,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "joy",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "x": 640,
+        "y": 1020,
+        "wires": [
+            [
+                "a55795b595f48c59"
+            ]
+        ]
+    },
+    {
+        "id": "070c963c38e20771",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "Switch Manual",
+        "label": "🖥️ MANUAL",
+        "group": "ba20ab0b6424725f",
+        "order": 2,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "screen",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "x": 640,
+        "y": 1060,
+        "wires": [
+            [
+                "a55795b595f48c59"
+            ]
+        ]
+    },
+    {
+        "id": "995e3026174767fc",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "Switch Follow",
+        "label": "🔄 LINE FOLLOW",
+        "group": "ba20ab0b6424725f",
+        "order": 3,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "line",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "x": 640,
+        "y": 1100,
+        "wires": [
+            [
+                "a55795b595f48c59"
+            ]
+        ]
+    },
+    {
+        "id": "983054a880dc8508",
+        "type": "ui_switch",
+        "z": "fb8a3eb31120acc4",
+        "name": "Switch Mission",
+        "label": "🎯 MISSION MODE",
+        "group": "ba20ab0b6424725f",
+        "order": 4,
+        "width": 6,
+        "height": 1,
+        "passthru": false,
+        "decouple": "true",
+        "topic": "mission",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "x": 640,
+        "y": 1140,
+        "wires": [
+            [
+                "a55795b595f48c59"
+            ]
+        ]
+    },
+    {
+        "id": "210e31d69759d9f0",
+        "type": "mqtt out",
+        "z": "fb8a3eb31120acc4",
+        "name": "CMD MODE",
+        "topic": "agv/control/mode",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 1190,
+        "y": 1140,
+        "wires": []
+    }
+]

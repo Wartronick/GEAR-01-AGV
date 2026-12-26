@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use GEAR-01 hardware, firmware, or vision architecture in your research, please cite it as below."
+title: "Hybrid Perception and Control Architecture for AGVs: Integrating Computer Vision and Deep Learning via Distributed Processing (GEAR-01)"
+type: software
+authors:
+  - family-names: Domingues
+    given-names: Alexandre
+    affiliation: "CPGEI / Federal University of Technology - Paraná (UTFPR)"
+  - family-names: Buiar
+    given-names: André Luiz
+    affiliation: "CPGEI / Federal University of Technology - Paraná (UTFPR)"
+  - family-names: Lazzaretti
+    given-names: André Eugenio
+    affiliation: "CPGEI / Federal University of Technology - Paraná (UTFPR)"
+repository-code: "https://github.com/Wartronick/GEAR-01-AGV"
+license: MIT
+year: 2026
+keywords:
+  - Deep Learning
+  - YOLOv8
+  - AGV
+  - OpenCV
+  - MQTT
+  - ESP8266
+  - Node-RED
+  - Mobile Robotics
